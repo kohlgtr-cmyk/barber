@@ -8,7 +8,7 @@
             "type": "chrome",
             "request": "launch",
             "name": "Open index.html",
-            "file": "/Users/dev/Desktop/projetos html/barber/index.html"
+            "file": "/Users/dev/Desktop/projetos-html/barber/index.html"
         }
     ]
 }
